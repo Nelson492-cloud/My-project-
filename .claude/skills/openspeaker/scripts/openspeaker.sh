@@ -73,5 +73,5 @@ case "$cmd" in
     create_then_poll "${AUTH[@]}" -H 'Content-Type: application/json' -X POST --data-raw "$2" "$BASE$PATH_ARG" ;;
   poll) poll "$1" "${2:-v1}" ;;
   get)  req "${AUTH[@]}" "$BASE$1" | jq . ;;
-  *) sed -n '2,8p' "$0"; exit 1 ;;
+  *) sed -n '2,7p' "$0"; exit 1 ;;
 esac
