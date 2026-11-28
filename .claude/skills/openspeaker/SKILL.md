@@ -33,6 +33,16 @@ Base URL: `https://api.ai33.pro`. Full endpoint reference: `references/api.md` �
 .claude/skills/openspeaker/scripts/openspeaker.sh poll <task_id>
 ```
 
+## Default voice
+
+The user's default voiceover voice is **Mike – Animation, Explainers & Gaming**: `elevenlabs_cBTYF7NiJbR8Bvmdeuse` (American male, casual, expressive, comedic; for animation, explainers and gaming).
+
+- Use it for every voiceover, TTS and narration request unless the user names another voice. Don't ask which voice to use.
+- In dialogue, use it as speaker A unless told otherwise; pick contrasting voices from `GET /v3/voices` for the other speakers.
+- Use it for dubbing and voice changer targets too, unless the user names another voice.
+- Cost is roughly 1 credit per character (179 credits for ~160 chars). For long scripts, mention the estimate before generating.
+- Save outputs to `output/` with a descriptive file name, and send the file to the user.
+
 ## Key rules
 
 - v3 `voice_id`s need a provider prefix: `elevenlabs_`, `minimax_`, `clone_`, `edge_`, `kokoro_`, `vbee_`, `fishaudio_`. Get real IDs from `GET /v3/voices?provider=...` — never invent one.
