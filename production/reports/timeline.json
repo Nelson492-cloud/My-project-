@@ -1,0 +1,1746 @@
+[
+ {
+  "t_old": 15.4,
+  "t": 0.0,
+  "img": "I102",
+  "mood": "h",
+  "anchor": "welcome to our supermarket",
+  "dur": 4.12
+ },
+ {
+  "t_old": 18.82,
+  "t": 4.12,
+  "img": "I025",
+  "mood": "a",
+  "anchor": "kang min-joon stopped breathing",
+  "dur": 11.7
+ },
+ {
+  "t_old": 30.52,
+  "t": 15.82,
+  "img": "I004",
+  "mood": "r",
+  "anchor": "it was his wife",
+  "dur": 6.62
+ },
+ {
+  "t_old": 37.14,
+  "t": 22.44,
+  "img": "I129",
+  "mood": "d",
+  "anchor": "meeting the same woman he had barely",
+  "dur": 5.82
+ },
+ {
+  "t_old": 42.96,
+  "t": 28.26,
+  "img": "I130",
+  "mood": "d",
+  "anchor": "been cheating on with the beautiful",
+  "dur": 5.08
+ },
+ {
+  "t_old": 48.04,
+  "t": 33.34,
+  "img": "I006",
+  "mood": "d",
+  "anchor": "what's wrong",
+  "dur": 5.42
+ },
+ {
+  "t_old": 53.46,
+  "t": 38.76,
+  "img": "I067",
+  "mood": "d",
+  "anchor": "lucia looked at him smiled politely",
+  "dur": 8.42
+ },
+ {
+  "t_old": 61.88,
+  "t": 47.18,
+  "img": "I027",
+  "mood": "a",
+  "anchor": "lucia what are you doing here",
+  "dur": 4.02
+ },
+ {
+  "t_old": 65.9,
+  "t": 51.2,
+  "img": "I066",
+  "mood": "d",
+  "anchor": "i'm working sir",
+  "dur": 4.82
+ },
+ {
+  "t_old": 70.72,
+  "t": 56.02,
+  "img": "I078",
+  "mood": "d",
+  "anchor": "opa do you know this woman",
+  "dur": 7.62
+ },
+ {
+  "t_old": 78.34,
+  "t": 63.64,
+  "img": "I079",
+  "mood": "e",
+  "anchor": "lucia heard everything",
+  "dur": 8.98
+ },
+ {
+  "t_old": 87.32,
+  "t": 72.62,
+  "img": "I090",
+  "mood": "d",
+  "anchor": "yoon-soo brought out her expensive purse",
+  "dur": 5.28
+ },
+ {
+  "t_old": 92.6,
+  "t": 77.9,
+  "img": "I086",
+  "mood": "d",
+  "anchor": "lucia processed the payment",
+  "dur": 8.0
+ },
+ {
+  "t_old": 100.6,
+  "t": 85.9,
+  "img": "I077",
+  "mood": "e",
+  "anchor": "then she looked directly at her husband",
+  "dur": 5.8
+ },
+ {
+  "t_old": 106.4,
+  "t": 91.7,
+  "img": "I107",
+  "mood": "d",
+  "anchor": "he had expected his wife to slap him",
+  "dur": 9.96
+ },
+ {
+  "t_old": null,
+  "t": 101.66,
+  "img": "I107x",
+  "mood": "d",
+  "anchor": "(auto angle)",
+  "dur": 7.88
+ },
+ {
+  "t_old": 124.24,
+  "t": 109.54,
+  "img": "I057",
+  "mood": "d",
+  "anchor": "as soon as they entered his expensive black car",
+  "dur": 12.72
+ },
+ {
+  "t_old": null,
+  "t": 122.26,
+  "img": "I057x",
+  "mood": "d",
+  "anchor": "(auto angle)",
+  "dur": 14.2
+ },
+ {
+  "t_old": 151.16,
+  "t": 136.46,
+  "img": "I070",
+  "mood": "a",
+  "anchor": "but yoon-soo wasn't satisfied",
+  "dur": 11.14
+ },
+ {
+  "t_old": 162.3,
+  "t": 147.6,
+  "img": "I125",
+  "mood": "d",
+  "anchor": "meanwhile behind the checkout counter",
+  "dur": 8.36
+ },
+ {
+  "t_old": 170.66,
+  "t": 155.96,
+  "img": "I020",
+  "mood": "e",
+  "anchor": "the man she had loved for four years",
+  "dur": 9.6
+ },
+ {
+  "t_old": 180.26,
+  "t": 165.56,
+  "img": "I046",
+  "mood": "d",
+  "anchor": "are you all right lucia",
+  "dur": 10.06
+ },
+ {
+  "t_old": 190.32,
+  "t": 175.62,
+  "img": "I043",
+  "mood": "f",
+  "anchor": "three years earlier",
+  "dur": 10.86
+ },
+ {
+  "t_old": 201.18,
+  "t": 186.48,
+  "img": "I032",
+  "mood": "d",
+  "anchor": "she had met min-joon at an international",
+  "dur": 10.1
+ },
+ {
+  "t_old": 211.28,
+  "t": 196.58,
+  "img": "I091",
+  "mood": "d",
+  "anchor": "unlike the wealthy",
+  "dur": 7.62
+ },
+ {
+  "t_old": 218.9,
+  "t": 204.2,
+  "img": "I131",
+  "mood": "d",
+  "anchor": "he loved listening to lucia",
+  "dur": 5.08
+ },
+ {
+  "t_old": 223.98,
+  "t": 209.28,
+  "img": "I127",
+  "mood": "e",
+  "anchor": "one evening after taking her out",
+  "dur": 12.62
+ },
+ {
+  "t_old": 236.6,
+  "t": 221.9,
+  "img": "I114",
+  "mood": "d",
+  "anchor": "she laughed are you always",
+  "dur": 6.08
+ },
+ {
+  "t_old": 242.68,
+  "t": 227.98,
+  "img": "I095",
+  "mood": "r",
+  "anchor": "lucia thought he was joking",
+  "dur": 9.42
+ },
+ {
+  "t_old": 252.1,
+  "t": 237.4,
+  "img": "I068",
+  "mood": "d",
+  "anchor": "his mother madam kang was particularly",
+  "dur": 8.02
+ },
+ {
+  "t_old": 260.12,
+  "t": 245.42,
+  "img": "I121",
+  "mood": "d",
+  "anchor": "during their first meeting",
+  "dur": 4.14
+ },
+ {
+  "t_old": 264.26,
+  "t": 249.56,
+  "img": "I045",
+  "mood": "d",
+  "anchor": "so you're the woman my son",
+  "dur": 7.32
+ },
+ {
+  "t_old": 271.58,
+  "t": 256.88,
+  "img": "I099",
+  "mood": "a",
+  "anchor": "madam kang examined her",
+  "dur": 10.88
+ },
+ {
+  "t_old": 282.46,
+  "t": 267.76,
+  "img": "I137",
+  "mood": "d",
+  "anchor": "min-joon immediately intervened",
+  "dur": 11.52
+ },
+ {
+  "t_old": 293.98,
+  "t": 279.28,
+  "img": "I136",
+  "mood": "e",
+  "anchor": "lucia had been hurt",
+  "dur": 9.66
+ },
+ {
+  "t_old": 303.64,
+  "t": 288.94,
+  "img": "I088",
+  "mood": "e",
+  "anchor": "their wedding was beautiful",
+  "dur": 4.86
+ },
+ {
+  "t_old": 308.5,
+  "t": 293.8,
+  "img": "I030",
+  "mood": "e",
+  "anchor": "and lucia genuinely believed",
+  "dur": 4.24
+ },
+ {
+  "t_old": 312.74,
+  "t": 298.04,
+  "img": "I022",
+  "mood": "d",
+  "anchor": "for the first year",
+  "dur": 5.06
+ },
+ {
+  "t_old": 317.8,
+  "t": 303.1,
+  "img": "I132",
+  "mood": "e",
+  "anchor": "took her on romantic vacations",
+  "dur": 4.5
+ },
+ {
+  "t_old": 322.3,
+  "t": 307.6,
+  "img": "I023",
+  "mood": "d",
+  "anchor": "but everything changed when his company",
+  "dur": 11.32
+ },
+ {
+  "t_old": 333.62,
+  "t": 318.92,
+  "img": "I010",
+  "mood": "e",
+  "anchor": "he started coming home late",
+  "dur": 12.68
+ },
+ {
+  "t_old": 346.3,
+  "t": 331.6,
+  "img": "I072",
+  "mood": "d",
+  "anchor": "june you've barely eaten",
+  "dur": 8.32
+ },
+ {
+  "t_old": null,
+  "t": 339.92,
+  "img": "I072x",
+  "mood": "d",
+  "anchor": "(auto angle)",
+  "dur": 12.3
+ },
+ {
+  "t_old": 366.92,
+  "t": 352.22,
+  "img": "I026",
+  "mood": "d",
+  "anchor": "he walked upstairs",
+  "dur": 2.74
+ },
+ {
+  "t_old": 369.66,
+  "t": 354.96,
+  "img": "I051",
+  "mood": "e",
+  "anchor": "lucia stood in the dining room",
+  "dur": 8.08
+ },
+ {
+  "t_old": 377.74,
+  "t": 363.04,
+  "img": "I085",
+  "mood": "d",
+  "anchor": "things became worse when yoon-soo",
+  "dur": 9.76
+ },
+ {
+  "t_old": 387.5,
+  "t": 372.8,
+  "img": "I002",
+  "mood": "d",
+  "anchor": "she was attractive wealthy",
+  "dur": 4.72
+ },
+ {
+  "t_old": 392.22,
+  "t": 377.52,
+  "img": "I089",
+  "mood": "d",
+  "anchor": "their business meetings gradually",
+  "dur": 3.46
+ },
+ {
+  "t_old": 395.68,
+  "t": 380.98,
+  "img": "I133",
+  "mood": "d",
+  "anchor": "private dinners became expensive hotel",
+  "dur": 8.76
+ },
+ {
+  "t_old": 404.44,
+  "t": 389.74,
+  "img": "I040",
+  "mood": "d",
+  "anchor": "he bought her jewelry",
+  "dur": 8.78
+ },
+ {
+  "t_old": 413.22,
+  "t": 398.52,
+  "img": "I044",
+  "mood": "d",
+  "anchor": "one evening she approached him",
+  "dur": 13.74
+ },
+ {
+  "t_old": null,
+  "t": 412.26,
+  "img": "I044x",
+  "mood": "d",
+  "anchor": "(auto angle)",
+  "dur": 10.12
+ },
+ {
+  "t_old": 437.08,
+  "t": 422.38,
+  "img": "I024",
+  "mood": "d",
+  "anchor": "he sighed and transferred",
+  "dur": 6.56
+ },
+ {
+  "t_old": 443.64,
+  "t": 428.94,
+  "img": "I124",
+  "mood": "e",
+  "anchor": "lucia nodded quietly",
+  "dur": 13.26
+ },
+ {
+  "t_old": 456.9,
+  "t": 442.2,
+  "img": "I033",
+  "mood": "a",
+  "anchor": "because one evening while min-joon",
+  "dur": 6.26
+ },
+ {
+  "t_old": 463.16,
+  "t": 448.46,
+  "img": "I058",
+  "mood": "a",
+  "anchor": "lucia wasn't someone who normally",
+  "dur": 7.52
+ },
+ {
+  "t_old": 470.68,
+  "t": 455.98,
+  "img": "I108",
+  "mood": "a",
+  "anchor": "a message appeared on the screen",
+  "dur": 12.52
+ },
+ {
+  "t_old": 483.2,
+  "t": 468.5,
+  "img": "I110",
+  "mood": "r",
+  "anchor": "another message arrived",
+  "dur": 9.56
+ },
+ {
+  "t_old": 492.76,
+  "t": 478.06,
+  "img": "I007",
+  "mood": "a",
+  "anchor": "she scrolled through the messages",
+  "dur": 9.82
+ },
+ {
+  "t_old": null,
+  "t": 487.88,
+  "img": "I007x",
+  "mood": "a",
+  "anchor": "(auto angle)",
+  "dur": 10.66
+ },
+ {
+  "t_old": 513.24,
+  "t": 498.54,
+  "img": "I119",
+  "mood": "e",
+  "anchor": "lucia covered her mouth at that moment",
+  "dur": 2.76
+ },
+ {
+  "t_old": 516.0,
+  "t": 501.3,
+  "img": "I138",
+  "mood": "a",
+  "anchor": "the bathroom door opened",
+  "dur": 16.02
+ },
+ {
+  "t_old": 532.02,
+  "t": 517.32,
+  "img": "I105",
+  "mood": "a",
+  "anchor": "then min-joon stretched out his hand",
+  "dur": 10.92
+ },
+ {
+  "t_old": 542.94,
+  "t": 528.24,
+  "img": "I111",
+  "mood": "a",
+  "anchor": "your phone is filled with pictures",
+  "dur": 5.0
+ },
+ {
+  "t_old": 547.94,
+  "t": 533.24,
+  "img": "I073",
+  "mood": "a",
+  "anchor": "he snatched the phone",
+  "dur": 13.3
+ },
+ {
+  "t_old": null,
+  "t": 546.54,
+  "img": "I073x",
+  "mood": "a",
+  "anchor": "(auto angle)",
+  "dur": 11.72
+ },
+ {
+  "t_old": 572.96,
+  "t": 558.26,
+  "img": "I094",
+  "mood": "r",
+  "anchor": "he finally turned towards her",
+  "dur": 5.66
+ },
+ {
+  "t_old": 578.62,
+  "t": 563.92,
+  "img": "I101",
+  "mood": "e",
+  "anchor": "lucia felt her knees weaken",
+  "dur": 7.34
+ },
+ {
+  "t_old": 585.96,
+  "t": 571.26,
+  "img": "I053",
+  "mood": "e",
+  "anchor": "tears rolled down her cheeks",
+  "dur": 14.86
+ },
+ {
+  "t_old": 600.82,
+  "t": 586.12,
+  "img": "I019",
+  "mood": "e",
+  "anchor": "why would you do this to me",
+  "dur": 10.58
+ },
+ {
+  "t_old": null,
+  "t": 596.7,
+  "img": "I019x",
+  "mood": "e",
+  "anchor": "(auto angle)",
+  "dur": 11.1
+ },
+ {
+  "t_old": 622.5,
+  "t": 607.8,
+  "img": "I052",
+  "mood": "e",
+  "anchor": "lucia watched him leave",
+  "dur": 7.4
+ },
+ {
+  "t_old": null,
+  "t": 615.2,
+  "img": "I052x",
+  "mood": "e",
+  "anchor": "(auto angle)",
+  "dur": 10.55
+ },
+ {
+  "t_old": 640.76,
+  "t": 625.75,
+  "img": "I013",
+  "mood": "f",
+  "anchor": "the following morning lucia woke up",
+  "dur": 13.62
+ },
+ {
+  "t_old": 654.5,
+  "t": 639.37,
+  "img": "I041",
+  "mood": "d",
+  "anchor": "but as she approached the kitchen",
+  "dur": 16.84
+ },
+ {
+  "t_old": 671.34,
+  "t": 656.21,
+  "img": "I116",
+  "mood": "d",
+  "anchor": "lucia's stomach tightened madam kang chuckled",
+  "dur": 13.48
+ },
+ {
+  "t_old": 684.82,
+  "t": 669.69,
+  "img": "I118",
+  "mood": "e",
+  "anchor": "lucia covered her mouth min-joon sighed",
+  "dur": 10.6
+ },
+ {
+  "t_old": null,
+  "t": 680.29,
+  "img": "I118x",
+  "mood": "e",
+  "anchor": "(auto angle)",
+  "dur": 10.82
+ },
+ {
+  "t_old": 706.24,
+  "t": 691.11,
+  "img": "I054",
+  "mood": "e",
+  "anchor": "then she heard something that made her grip",
+  "dur": 3.24
+ },
+ {
+  "t_old": 709.48,
+  "t": 694.35,
+  "img": "I116b",
+  "mood": "a",
+  "anchor": "min-joon you need to divorce her",
+  "dur": 16.3
+ },
+ {
+  "t_old": 725.78,
+  "t": 710.65,
+  "img": "I054b",
+  "mood": "e",
+  "anchor": "lucia waited for her husband to defend",
+  "dur": 6.16
+ },
+ {
+  "t_old": 731.94,
+  "t": 716.81,
+  "img": "I041b",
+  "mood": "a",
+  "anchor": "but instead he said something",
+  "dur": 9.26
+ },
+ {
+  "t_old": 741.2,
+  "t": 726.07,
+  "img": "I118b",
+  "mood": "e",
+  "anchor": "lucia slowly stepped backwards",
+  "dur": 9.92
+ },
+ {
+  "t_old": 751.12,
+  "t": 735.99,
+  "img": "I112",
+  "mood": "e",
+  "anchor": "she returned upstairs",
+  "dur": 8.3
+ },
+ {
+  "t_old": 759.42,
+  "t": 744.29,
+  "img": "I104",
+  "mood": "e",
+  "anchor": "she remembered how min-joon had held",
+  "dur": 13.96
+ },
+ {
+  "t_old": 773.38,
+  "t": 758.25,
+  "img": "I017",
+  "mood": "d",
+  "anchor": "that afternoon min-joon left",
+  "dur": 8.34
+ },
+ {
+  "t_old": 781.72,
+  "t": 766.59,
+  "img": "I008",
+  "mood": "d",
+  "anchor": "she began searching for employment",
+  "dur": 10.66
+ },
+ {
+  "t_old": null,
+  "t": 777.25,
+  "img": "I008x",
+  "mood": "d",
+  "anchor": "(auto angle)",
+  "dur": 8.32
+ },
+ {
+  "t_old": 800.6999999999999,
+  "t": 785.57,
+  "img": "I076",
+  "mood": "e",
+  "anchor": "after several applications",
+  "dur": 16.02
+ },
+ {
+  "t_old": 816.72,
+  "t": 801.59,
+  "img": "I015",
+  "mood": "d",
+  "anchor": "she attended the interview",
+  "dur": 2.64
+ },
+ {
+  "t_old": 819.36,
+  "t": 804.23,
+  "img": "I064",
+  "mood": "d",
+  "anchor": "the supervisor a middle-aged",
+  "dur": 16.34
+ },
+ {
+  "t_old": 835.7,
+  "t": 820.57,
+  "img": "I081",
+  "mood": "d",
+  "anchor": "mrs park smiled your korean",
+  "dur": 13.58
+ },
+ {
+  "t_old": 849.28,
+  "t": 834.15,
+  "img": "I039",
+  "mood": "d",
+  "anchor": "can you start next monday",
+  "dur": 9.62
+ },
+ {
+  "t_old": 858.9,
+  "t": 843.77,
+  "img": "I034",
+  "mood": "d",
+  "anchor": "she started working the following monday",
+  "dur": 8.72
+ },
+ {
+  "t_old": 867.62,
+  "t": 852.49,
+  "img": "I103",
+  "mood": "d",
+  "anchor": "she treated customers respectfully",
+  "dur": 10.92
+ },
+ {
+  "t_old": 878.54,
+  "t": 863.41,
+  "img": "I037",
+  "mood": "d",
+  "anchor": "during their lunch break",
+  "dur": 9.98
+ },
+ {
+  "t_old": 888.52,
+  "t": 873.39,
+  "img": "I123",
+  "mood": "e",
+  "anchor": "lucia smiled faintly",
+  "dur": 11.82
+ },
+ {
+  "t_old": null,
+  "t": 885.21,
+  "img": "I123x",
+  "mood": "e",
+  "anchor": "(auto angle)",
+  "dur": 10.98
+ },
+ {
+  "t_old": 911.32,
+  "t": 896.19,
+  "img": "I023b",
+  "mood": "d",
+  "anchor": "he spent several nights away",
+  "dur": 13.1
+ },
+ {
+  "t_old": 924.42,
+  "t": 909.29,
+  "img": "I097",
+  "mood": "d",
+  "anchor": "one evening yun seo visited his office",
+  "dur": 10.42
+ },
+ {
+  "t_old": 934.84,
+  "t": 919.71,
+  "img": "I063",
+  "mood": "r",
+  "anchor": "she opened the bag and revealed",
+  "dur": 7.7
+ },
+ {
+  "t_old": 942.54,
+  "t": 927.41,
+  "img": "I117",
+  "mood": "d",
+  "anchor": "yun seo sat on his lap",
+  "dur": 11.8
+ },
+ {
+  "t_old": 954.34,
+  "t": 939.21,
+  "img": "I117b",
+  "mood": "d",
+  "anchor": "min jun's smile disappeared",
+  "dur": 7.38
+ },
+ {
+  "t_old": 961.72,
+  "t": 946.59,
+  "img": "I063b",
+  "mood": "d",
+  "anchor": "yun seo crossed her arms",
+  "dur": 12.46
+ },
+ {
+  "t_old": 974.18,
+  "t": 959.05,
+  "img": "I117c",
+  "mood": "d",
+  "anchor": "she leaned closer",
+  "dur": 9.92
+ },
+ {
+  "t_old": 984.1,
+  "t": 968.97,
+  "img": "I069",
+  "mood": "a",
+  "anchor": "a few days later she decided to investigate",
+  "dur": 11.06
+ },
+ {
+  "t_old": 995.16,
+  "t": 980.03,
+  "img": "I109",
+  "mood": "r",
+  "anchor": "eventually found a staff photograph",
+  "dur": 9.52
+ },
+ {
+  "t_old": null,
+  "t": 989.55,
+  "img": "I109x",
+  "mood": "r",
+  "anchor": "(auto angle)",
+  "dur": 9.04
+ },
+ {
+  "t_old": 1013.72,
+  "t": 998.59,
+  "img": "I074",
+  "mood": "a",
+  "anchor": "she immediately called min jun",
+  "dur": 8.92
+ },
+ {
+  "t_old": 1022.64,
+  "t": 1007.51,
+  "img": "I023c",
+  "mood": "d",
+  "anchor": "min jun went silent",
+  "dur": 8.6
+ },
+ {
+  "t_old": 1031.24,
+  "t": 1016.11,
+  "img": "I074b",
+  "mood": "a",
+  "anchor": "she's your wife",
+  "dur": 6.94
+ },
+ {
+  "t_old": 1038.18,
+  "t": 1023.05,
+  "img": "I023d",
+  "mood": "a",
+  "anchor": "min jun became irritated",
+  "dur": 5.72
+ },
+ {
+  "t_old": 1043.9,
+  "t": 1028.77,
+  "img": "I074c",
+  "mood": "a",
+  "anchor": "i want you to finish what you started",
+  "dur": 8.2
+ },
+ {
+  "t_old": 1052.1,
+  "t": 1036.97,
+  "img": "I014",
+  "mood": "d",
+  "anchor": "she decided to visit the supermarket herself",
+  "dur": 8.74
+ },
+ {
+  "t_old": 1060.84,
+  "t": 1045.71,
+  "img": "I042",
+  "mood": "d",
+  "anchor": "lucia was arranging products",
+  "dur": 5.88
+ },
+ {
+  "t_old": 1066.72,
+  "t": 1051.59,
+  "img": "I048",
+  "mood": "d",
+  "anchor": "yun seo smiled sarcastically",
+  "dur": 10.52
+ },
+ {
+  "t_old": 1077.24,
+  "t": 1062.11,
+  "img": "I050",
+  "mood": "d",
+  "anchor": "so you're really working here",
+  "dur": 13.06
+ },
+ {
+  "t_old": 1090.3,
+  "t": 1075.17,
+  "img": "I036",
+  "mood": "a",
+  "anchor": "yun seo leaned closer don't pretend",
+  "dur": 6.26
+ },
+ {
+  "t_old": 1096.56,
+  "t": 1081.43,
+  "img": "I061",
+  "mood": "e",
+  "anchor": "lucia's expression tightened",
+  "dur": 10.82
+ },
+ {
+  "t_old": 1107.38,
+  "t": 1092.25,
+  "img": "I001",
+  "mood": "d",
+  "anchor": "lucia took a deep breath then i suggest",
+  "dur": 8.14
+ },
+ {
+  "t_old": 1115.52,
+  "t": 1100.39,
+  "img": "I084",
+  "mood": "a",
+  "anchor": "you should be careful how you speak",
+  "dur": 9.14
+ },
+ {
+  "t_old": 1124.66,
+  "t": 1109.53,
+  "img": "I012",
+  "mood": "d",
+  "anchor": "yun seo picked up her handbag",
+  "dur": 12.26
+ },
+ {
+  "t_old": 1136.92,
+  "t": 1121.79,
+  "img": "I018",
+  "mood": "r",
+  "anchor": "mrs park had witnessed everything",
+  "dur": 4.12
+ },
+ {
+  "t_old": 1141.04,
+  "t": 1125.91,
+  "img": "I075",
+  "mood": "d",
+  "anchor": "she called lucia into her office",
+  "dur": 12.82
+ },
+ {
+  "t_old": 1153.86,
+  "t": 1138.73,
+  "img": "I056",
+  "mood": "d",
+  "anchor": "she opened lucia's employment file",
+  "dur": 9.42
+ },
+ {
+  "t_old": 1163.28,
+  "t": 1148.15,
+  "img": "I075b",
+  "mood": "d",
+  "anchor": "lucia smiled thank you",
+  "dur": 7.2
+ },
+ {
+  "t_old": 1170.48,
+  "t": 1155.35,
+  "img": "I056b",
+  "mood": "d",
+  "anchor": "why are you working as a cashier when you have",
+  "dur": 5.5
+ },
+ {
+  "t_old": 1175.98,
+  "t": 1160.85,
+  "img": "I075c",
+  "mood": "e",
+  "anchor": "lucia lowered her eyes",
+  "dur": 8.92
+ },
+ {
+  "t_old": 1184.9,
+  "t": 1169.77,
+  "img": "I056c",
+  "mood": "d",
+  "anchor": "we're expanding",
+  "dur": 7.58
+ },
+ {
+  "t_old": 1192.48,
+  "t": 1177.35,
+  "img": "I059",
+  "mood": "r",
+  "anchor": "are you offering me another position",
+  "dur": 3.02
+ },
+ {
+  "t_old": 1195.5,
+  "t": 1180.37,
+  "img": "I028",
+  "mood": "d",
+  "anchor": "i would like to move you",
+  "dur": 9.48
+ },
+ {
+  "t_old": 1204.98,
+  "t": 1189.85,
+  "img": "I083",
+  "mood": "e",
+  "anchor": "tears filled lucia's eyes",
+  "dur": 9.3
+ },
+ {
+  "t_old": 1214.28,
+  "t": 1199.15,
+  "img": "I082",
+  "mood": "e",
+  "anchor": "lucia left the office with a feeling",
+  "dur": 10.36
+ },
+ {
+  "t_old": 1224.64,
+  "t": 1209.51,
+  "img": "I106",
+  "mood": "a",
+  "anchor": "madam kang had just received a phone call",
+  "dur": 9.6
+ },
+ {
+  "t_old": null,
+  "t": 1219.11,
+  "img": "I106x",
+  "mood": "a",
+  "anchor": "(auto angle)",
+  "dur": 7.56
+ },
+ {
+  "t_old": 1241.8,
+  "t": 1226.67,
+  "img": "I120",
+  "mood": "a",
+  "anchor": "madam kang stood up",
+  "dur": 15.66
+ },
+ {
+  "t_old": 1257.9,
+  "t": 1242.33,
+  "img": "I038",
+  "mood": "f",
+  "anchor": "madam kang arrived at the supermarket",
+  "dur": 8.94
+ },
+ {
+  "t_old": 1266.84,
+  "t": 1251.27,
+  "img": "I071",
+  "mood": "a",
+  "anchor": "the moment she spotted lucia",
+  "dur": 13.8
+ },
+ {
+  "t_old": 1280.64,
+  "t": 1265.07,
+  "img": "I122",
+  "mood": "d",
+  "anchor": "madam kang looked at her uniform",
+  "dur": 7.68
+ },
+ {
+  "t_old": 1288.32,
+  "t": 1272.75,
+  "img": "I093",
+  "mood": "d",
+  "anchor": "yoon seo stepped forward honestly",
+  "dur": 9.68
+ },
+ {
+  "t_old": 1298.0,
+  "t": 1282.43,
+  "img": "I031",
+  "mood": "a",
+  "anchor": "madam kang shook her head",
+  "dur": 13.74
+ },
+ {
+  "t_old": 1311.7400000000002,
+  "t": 1296.17,
+  "img": "I115",
+  "mood": "d",
+  "anchor": "madam kang laughed loudly",
+  "dur": 9.4
+ },
+ {
+  "t_old": 1321.14,
+  "t": 1305.57,
+  "img": "I092",
+  "mood": "d",
+  "anchor": "lucia looked directly at her perhaps",
+  "dur": 6.52
+ },
+ {
+  "t_old": 1327.66,
+  "t": 1312.09,
+  "img": "I021",
+  "mood": "d",
+  "anchor": "yoon seo scoffed",
+  "dur": 3.44
+ },
+ {
+  "t_old": 1331.1,
+  "t": 1315.53,
+  "img": "I060",
+  "mood": "a",
+  "anchor": "lucia's expression hardened",
+  "dur": 7.18
+ },
+ {
+  "t_old": 1338.28,
+  "t": 1322.71,
+  "img": "I093b",
+  "mood": "d",
+  "anchor": "madam kang nodded approvingly",
+  "dur": 9.24
+ },
+ {
+  "t_old": 1347.52,
+  "t": 1331.95,
+  "img": "I060b",
+  "mood": "e",
+  "anchor": "lucia felt her heart beating faster",
+  "dur": 8.46
+ },
+ {
+  "t_old": 1355.98,
+  "t": 1340.41,
+  "img": "I092b",
+  "mood": "e",
+  "anchor": "madam kang i respected you",
+  "dur": 7.76
+ },
+ {
+  "t_old": 1363.74,
+  "t": 1348.17,
+  "img": "I065",
+  "mood": "d",
+  "anchor": "her mother-in-law rolled her eyes",
+  "dur": 11.68
+ },
+ {
+  "t_old": 1375.42,
+  "t": 1359.85,
+  "img": "I029",
+  "mood": "d",
+  "anchor": "mrs park had arrived",
+  "dur": 6.22
+ },
+ {
+  "t_old": 1381.64,
+  "t": 1366.07,
+  "img": "I098",
+  "mood": "a",
+  "anchor": "madam kang turned towards her who are you",
+  "dur": 5.46
+ },
+ {
+  "t_old": 1387.1,
+  "t": 1371.53,
+  "img": "I035",
+  "mood": "r",
+  "anchor": "i'm the owner of this supermarket",
+  "dur": 9.14
+ },
+ {
+  "t_old": null,
+  "t": 1380.67,
+  "img": "I035x",
+  "mood": "r",
+  "anchor": "(auto angle)",
+  "dur": 10.32
+ },
+ {
+  "t_old": 1406.56,
+  "t": 1390.99,
+  "img": "I055",
+  "mood": "d",
+  "anchor": "then i suggest you keep your conversation",
+  "dur": 11.4
+ },
+ {
+  "t_old": 1417.96,
+  "t": 1402.39,
+  "img": "I003",
+  "mood": "d",
+  "anchor": "younso stepped forward",
+  "dur": 7.4
+ },
+ {
+  "t_old": 1425.36,
+  "t": 1409.79,
+  "img": "I055b",
+  "mood": "d",
+  "anchor": "mrs park nodded interesting",
+  "dur": 9.76
+ },
+ {
+  "t_old": 1435.12,
+  "t": 1419.55,
+  "img": "I029b",
+  "mood": "r",
+  "anchor": "actually lucia is one of my most promising",
+  "dur": 8.58
+ },
+ {
+  "t_old": 1443.7,
+  "t": 1428.13,
+  "img": "I100",
+  "mood": "a",
+  "anchor": "younso's smile disappeared",
+  "dur": 11.06
+ },
+ {
+  "t_old": null,
+  "t": 1439.19,
+  "img": "I100x",
+  "mood": "a",
+  "anchor": "(auto angle)",
+  "dur": 9.56
+ },
+ {
+  "t_old": 1464.32,
+  "t": 1448.75,
+  "img": "I135",
+  "mood": "a",
+  "anchor": "min-joon walked in",
+  "dur": 11.96
+ },
+ {
+  "t_old": 1476.28,
+  "t": 1460.71,
+  "img": "I047",
+  "mood": "a",
+  "anchor": "madam kang immediately complained",
+  "dur": 8.9
+ },
+ {
+  "t_old": 1485.18,
+  "t": 1469.61,
+  "img": "I135b",
+  "mood": "d",
+  "anchor": "min-joon looked at lucia can we talk outside",
+  "dur": 8.02
+ },
+ {
+  "t_old": 1493.2,
+  "t": 1477.63,
+  "img": "I055c",
+  "mood": "d",
+  "anchor": "mrs park interrupted",
+  "dur": 9.74
+ },
+ {
+  "t_old": 1502.94,
+  "t": 1487.37,
+  "img": "I047b",
+  "mood": "d",
+  "anchor": "min-joon looked embarrassed",
+  "dur": 8.96
+ },
+ {
+  "t_old": 1511.9,
+  "t": 1496.33,
+  "img": "I042b",
+  "mood": "d",
+  "anchor": "lucia nodded and returned to her duties",
+  "dur": 4.42
+ },
+ {
+  "t_old": 1516.32,
+  "t": 1500.75,
+  "img": "I049",
+  "mood": "d",
+  "anchor": "she walked outside and found min-joon",
+  "dur": 9.94
+ },
+ {
+  "t_old": null,
+  "t": 1510.69,
+  "img": "I049x",
+  "mood": "d",
+  "anchor": "(auto angle)",
+  "dur": 13.02
+ },
+ {
+  "t_old": 1539.28,
+  "t": 1523.71,
+  "img": "I113",
+  "mood": "d",
+  "anchor": "lucia laughed bitterly",
+  "dur": 7.32
+ },
+ {
+  "t_old": 1546.6,
+  "t": 1531.03,
+  "img": "I049b",
+  "mood": "d",
+  "anchor": "min-joon looked away",
+  "dur": 12.9
+ },
+ {
+  "t_old": null,
+  "t": 1543.93,
+  "img": "I049bx",
+  "mood": "d",
+  "anchor": "(auto angle)",
+  "dur": 11.44
+ },
+ {
+  "t_old": 1570.94,
+  "t": 1555.37,
+  "img": "I113b",
+  "mood": "a",
+  "anchor": "you didn't accidentally cheat",
+  "dur": 16.12
+ },
+ {
+  "t_old": 1587.06,
+  "t": 1571.49,
+  "img": "I049c",
+  "mood": "d",
+  "anchor": "min-joon lowered his voice",
+  "dur": 10.16
+ },
+ {
+  "t_old": 1597.22,
+  "t": 1581.65,
+  "img": "I113c",
+  "mood": "e",
+  "anchor": "that house is no longer my home",
+  "dur": 6.68
+ },
+ {
+  "t_old": 1603.9,
+  "t": 1588.33,
+  "img": "I049d",
+  "mood": "a",
+  "anchor": "min-joon reached for her hand",
+  "dur": 8.98
+ },
+ {
+  "t_old": 1612.88,
+  "t": 1597.31,
+  "img": "I113d",
+  "mood": "e",
+  "anchor": "lucia's eyes filled with tears",
+  "dur": 13.86
+ },
+ {
+  "t_old": 1626.74,
+  "t": 1611.17,
+  "img": "I062",
+  "mood": "r",
+  "anchor": "i'm consulting a lawyer",
+  "dur": 12.68
+ },
+ {
+  "t_old": 1639.42,
+  "t": 1623.85,
+  "img": "I011",
+  "mood": "e",
+  "anchor": "she turned and walked away",
+  "dur": 8.96
+ },
+ {
+  "t_old": 1648.38,
+  "t": 1632.81,
+  "img": "I011b",
+  "mood": "e",
+  "anchor": "for the first time he felt genuinely afraid",
+  "dur": 3.5
+ },
+ {
+  "t_old": 1651.88,
+  "t": 1636.31,
+  "img": "I117d",
+  "mood": "d",
+  "anchor": "but he wasn't the only person",
+  "dur": 13.46
+ },
+ {
+  "t_old": 1665.34,
+  "t": 1649.77,
+  "img": "I005b",
+  "mood": "a",
+  "anchor": "she confronted him at his office",
+  "dur": 9.64
+ },
+ {
+  "t_old": null,
+  "t": 1659.41,
+  "img": "I005bx",
+  "mood": "a",
+  "anchor": "(auto angle)",
+  "dur": 8.88
+ },
+ {
+  "t_old": 1683.86,
+  "t": 1668.29,
+  "img": "I097b",
+  "mood": "d",
+  "anchor": "you need time",
+  "dur": 5.78
+ },
+ {
+  "t_old": 1689.64,
+  "t": 1674.07,
+  "img": "I005c",
+  "mood": "a",
+  "anchor": "min-joon tried to hold her hand",
+  "dur": 13.12
+ },
+ {
+  "t_old": 1702.76,
+  "t": 1687.19,
+  "img": "I005",
+  "mood": "a",
+  "anchor": "she picked up her handbag and walked out",
+  "dur": 5.48
+ },
+ {
+  "t_old": 1708.24,
+  "t": 1692.67,
+  "img": "I009",
+  "mood": "e",
+  "anchor": "meanwhile lucia moved into",
+  "dur": 10.86
+ },
+ {
+  "t_old": 1719.1,
+  "t": 1703.53,
+  "img": "I087",
+  "mood": "r",
+  "anchor": "three months later she was officially",
+  "dur": 4.58
+ },
+ {
+  "t_old": 1723.68,
+  "t": 1708.11,
+  "img": "I009b",
+  "mood": "e",
+  "anchor": "she also began rebuilding",
+  "dur": 10.82
+ },
+ {
+  "t_old": 1734.5,
+  "t": 1718.93,
+  "img": "I024b",
+  "mood": "e",
+  "anchor": "when min-joon received the divorce papers",
+  "dur": 5.56
+ },
+ {
+  "t_old": 1740.06,
+  "t": 1724.49,
+  "img": "I102b",
+  "mood": "f",
+  "anchor": "he remembered the woman who had welcomed",
+  "dur": 3.52
+ },
+ {
+  "t_old": 1743.58,
+  "t": 1728.01,
+  "img": "I067b",
+  "mood": "f",
+  "anchor": "he remembered how she had scanned",
+  "dur": 3.86
+ },
+ {
+  "t_old": 1747.44,
+  "t": 1731.87,
+  "img": "I024c",
+  "mood": "e",
+  "anchor": "and he finally understood",
+  "dur": 4.9
+ },
+ {
+  "t_old": 1752.34,
+  "t": 1736.77,
+  "img": "I128",
+  "mood": "d",
+  "anchor": "several months later he returned",
+  "dur": 13.26
+ },
+ {
+  "t_old": 1765.6000000000001,
+  "t": 1750.03,
+  "img": "I128b",
+  "mood": "d",
+  "anchor": "lucia she turned",
+  "dur": 12.92
+ },
+ {
+  "t_old": 1778.52,
+  "t": 1762.95,
+  "img": "I134",
+  "mood": "e",
+  "anchor": "i've been wanting to speak to you",
+  "dur": 14.32
+ },
+ {
+  "t_old": 1792.84,
+  "t": 1777.27,
+  "img": "I134b",
+  "mood": "e",
+  "anchor": "lucia listened quietly",
+  "dur": 10.24
+ },
+ {
+  "t_old": 1803.08,
+  "t": 1787.51,
+  "img": "I134c",
+  "mood": "e",
+  "anchor": "his eyes became watery",
+  "dur": 4.18
+ },
+ {
+  "t_old": 1807.26,
+  "t": 1791.69,
+  "img": "I134d",
+  "mood": "e",
+  "anchor": "lucia took a deep breath i don't hate you",
+  "dur": 13.54
+ },
+ {
+  "t_old": 1820.8,
+  "t": 1805.23,
+  "img": "I134e",
+  "mood": "e",
+  "anchor": "she smiled gently",
+  "dur": 7.06
+ },
+ {
+  "t_old": 1827.86,
+  "t": 1812.29,
+  "img": "I016",
+  "mood": "e",
+  "anchor": "lucia watched him disappear",
+  "dur": 5.22
+ },
+ {
+  "t_old": 1833.08,
+  "t": 1817.51,
+  "img": "I126",
+  "mood": "e",
+  "anchor": "that evening she received a video call",
+  "dur": 13.96
+ },
+ {
+  "t_old": 1847.04,
+  "t": 1831.47,
+  "img": "I126b",
+  "mood": "d",
+  "anchor": "mama you ask me these questions",
+  "dur": 8.58
+ },
+ {
+  "t_old": 1855.62,
+  "t": 1840.05,
+  "img": "I126c",
+  "mood": "e",
+  "anchor": "then her mother asked",
+  "dur": 4.66
+ },
+ {
+  "t_old": 1860.28,
+  "t": 1844.71,
+  "img": "I080",
+  "mood": "e",
+  "anchor": "lucia looked around her beautiful new office",
+  "dur": 5.48
+ },
+ {
+  "t_old": 1865.76,
+  "t": 1850.19,
+  "img": "I110b",
+  "mood": "f",
+  "anchor": "the betrayal",
+  "dur": 1.12
+ },
+ {
+  "t_old": 1866.88,
+  "t": 1851.31,
+  "img": "I122b",
+  "mood": "f",
+  "anchor": "the humiliation",
+  "dur": 1.48
+ },
+ {
+  "t_old": 1868.36,
+  "t": 1852.79,
+  "img": "I010b",
+  "mood": "f",
+  "anchor": "the loneliness",
+  "dur": 1.28
+ },
+ {
+  "t_old": 1869.64,
+  "t": 1854.07,
+  "img": "I052b",
+  "mood": "f",
+  "anchor": "the nights she had cried",
+  "dur": 2.52
+ },
+ {
+  "t_old": 1872.16,
+  "t": 1856.59,
+  "img": "I080b",
+  "mood": "e",
+  "anchor": "then she smiled yes mama",
+  "dur": 6.1
+ },
+ {
+  "t_old": 1878.26,
+  "t": 1862.69,
+  "img": "I026b",
+  "mood": "d",
+  "anchor": "min-joon had once believed",
+  "dur": 8.32
+ },
+ {
+  "t_old": 1886.58,
+  "t": 1871.01,
+  "img": "I020b",
+  "mood": "e",
+  "anchor": "the woman he had humiliated",
+  "dur": 2.94
+ },
+ {
+  "t_old": 1889.52,
+  "t": 1873.95,
+  "img": "I087b",
+  "mood": "r",
+  "anchor": "had found the strength",
+  "dur": 2.98
+ },
+ {
+  "t_old": 1892.5,
+  "t": 1876.93,
+  "img": "I082b",
+  "mood": "e",
+  "anchor": "she didn't need to become rich",
+  "dur": 5.76
+ },
+ {
+  "t_old": 1898.26,
+  "t": 1882.69,
+  "img": "I083b",
+  "mood": "e",
+  "anchor": "she simply needed to recognize",
+  "dur": 3.44
+ },
+ {
+  "t_old": 1901.7,
+  "t": 1886.13,
+  "img": "I016b",
+  "mood": "e",
+  "anchor": "sometimes the greatest revenge",
+  "dur": 6.36
+ },
+ {
+  "t_old": 1908.06,
+  "t": 1892.49,
+  "img": "I126d",
+  "mood": "d",
+  "anchor": "and if you've enjoyed",
+  "dur": 12.8
+ },
+ {
+  "t_old": 1920.86,
+  "t": 1905.29,
+  "img": "I134f",
+  "mood": "d",
+  "anchor": "if you were lucia would you have forgiven",
+  "dur": 3.0
+ },
+ {
+  "t_old": 1923.86,
+  "t": 1908.29,
+  "img": "I011c",
+  "mood": "e",
+  "anchor": "or would you have walked away forever",
+  "dur": 4.62
+ },
+ {
+  "t_old": 1928.48,
+  "t": 1912.91,
+  "img": "I080c",
+  "mood": "r",
+  "anchor": "thank you for watching",
+  "dur": 11.29
+ }
+]
