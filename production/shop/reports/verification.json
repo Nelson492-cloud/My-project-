@@ -1,0 +1,30 @@
+{
+ "video": "h264 (High), 1920x1080, 30/1 fps, yuv420p, DAR None",
+ "audio": "aac 48000 Hz, 2 ch, 191 kbps",
+ "duration": "34:49.46 (2089.46s)",
+ "size_MB": 1583.7,
+ "bitrate_Mbps": 6.06,
+ "faststart(moov at front)": true,
+ "decode_errors": 0,
+ "black_segments": [
+  [
+   "2088.9",
+   "2089.33"
+  ]
+ ],
+ "silences_over_2s": [
+  [
+   "2085.18",
+   "2089.47"
+  ]
+ ],
+ "frames_decoded": 62681,
+ "images_expected": 175,
+ "images_identified_on_screen": 175,
+ "image_mismatches": [],
+ "audio_offset_ms_at_1m_16m_30m": [
+  0.0,
+  0.0,
+  0.0
+ ]
+}
