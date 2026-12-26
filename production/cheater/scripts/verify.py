@@ -67,12 +67,12 @@ def pcm_b(path, t0, d=20):
     o = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(t0), '-t', str(d), '-i', path, '-ac', '1', '-ar', '8000', '-f', 'f32le', '-'], capture_output=True).stdout
     return np.frombuffer(o, dtype=np.float32)
 lags = []
-for t0 in (60, 640, 1200):
+for t0 in (60, 1300, 2500):
     x, y = pcm_b(F, t0), pcm_b('temp/narration_clean.wav', t0)
     n = min(len(x), len(y)); x, y = x[:n] - x[:n].mean(), y[:n] - y[:n].mean()
     c = np.fft.irfft(np.fft.rfft(x, 2 * n) * np.conj(np.fft.rfft(y, 2 * n)))
     lag = int(np.argmax(c)); lag = lag if lag < n else lag - 2 * n
     lags.append(round(lag / 8000 * 1000, 1))
-rep['audio_offset_ms_at_1m_10m_20m'] = lags
+rep['audio_offset_ms_at_1m_22m_42m'] = lags
 print(json.dumps(rep, indent=1))
 json.dump(rep, open('analysis/verification.json', 'w'), indent=1)
