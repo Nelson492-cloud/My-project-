@@ -10,7 +10,9 @@ def get(args,out):
     while True:
         r=subprocess.run(['curl','-s','-m','40','-A',UA,'-o',out,'-w','%{http_code}']+args,capture_output=True,text=True)
         code=r.stdout.strip(); print(time.strftime('%H:%M:%S'),code,args[-1][:90],flush=True)
-        if code=='200': return True
+        if code=='200':
+            if out.endswith('.json') and '"error"' in open(out).read(300): time.sleep(75); continue
+            return True
         if code in ('404','400'): return False
         time.sleep(75)
 meta=json.load(open('net/meta.json')) if os.path.exists('net/meta.json') else {}
