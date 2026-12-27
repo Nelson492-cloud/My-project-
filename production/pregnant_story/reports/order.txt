@@ -1,0 +1,226 @@
+P001    0.0 Pregnant woman smoothing dress
+P002    4.0 Man gesturing contemptuously at ...
+P003    8.0 Man holding woman wrist
+P004   16.0 Man gripping woman's wrist
+P005   22.0 Man pulling pregnant woman
+P006   26.0 Pregnant woman begging man
+P007   30.0 Pregnant woman crying in corridor
+P008   36.0 Man glaring at security guard
+P009   40.0 Man ordering guards to escort
+P010   44.0 Woman watching husband embrace m...
+P011   52.0 Man and woman facing Becky
+P012   54.0 Woman mocking Becky in corridor
+P013   60.0 Pregnant woman talking in corridor
+P014   62.0 Woman judging pregnant woman
+P015   68.0 Woman calling in hotel doorway
+P016   72.0 Man laughing in hotel corridor
+P017   74.0 Pregnant woman whispering in cor...
+P018   80.0 Woman adjusting diamond necklace
+P019   84.0 Pregnant woman fastening earrings
+P020   88.0 Man pulling pregnant woman
+P021   92.0 Pregnant woman pleading with man
+P022  268.0 Man holding woman's hands
+P023  272.0 Couple exchanging wedding vows
+P024  276.0 Man and woman holding hands
+P025  280.0 Man looking at luxury items
+P026  284.0 Man snatches handbag and shouts
+P027  288.0 Handbag dropping on marble floor
+P028  292.0 Pregnant woman pleading with guards
+P029  296.0 Guards guiding pregnant woman
+P030  302.0 Pregnant woman leaving hotel cor...
+P031  306.0 Man standing at window
+P032  310.0 Man rolling eyes in corridor
+P033  314.0 Service door slamming shut in
+P034  318.0 Pregnant woman standing in snow
+P035  322.0 Pregnant woman sitting on bench
+P036  326.0 Pregnant woman sitting on bench
+P037  332.0 Woman cradling pregnant belly
+P038  336.0 Guests celebrating in luxury bal...
+P039  340.0 SUVs driving through snowy streets
+P040  346.0 Woman and man sharing coffee
+P041  350.0 Man surprising woman with roses
+P042  574.0 Man rejecting food from woman
+P043  576.0 Man criticizing dress to woman
+P044  578.0 Man snatches phone from woman
+P045  584.0 Woman confronts man about phone
+P046  590.0 Woman reading phone in shock
+P047  594.0 Woman reaching for smartphone me...
+P048  598.0 Woman looking at glowing phone
+P049  604.0 Man and woman walking together
+P050  608.0 Woman gifting watch to man
+P051  612.0 Man shouting at crying woman
+P052  614.0 Man and woman sharing wine
+P053  618.0 Men shaking hands in boardroom
+P054  622.0 Man sitting stressed at desk
+P055  628.0 Man defending wife to mother
+P056  632.0 Woman speaks sternly to man
+P057  636.0 Relatives whispering at family g...
+P058  638.0 Woman judging woman at gathering
+P059  644.0 Woman washing dishes in kitchen
+P060  650.0 Becky sits in bedroom
+P061  764.0 Man adjusting suit jacket
+P062  766.0 Woman holding pregnancy test to
+P063  772.0 Man and woman hugging
+P064  774.0 Man ignoring pregnant woman
+P065  780.0 Woman looking at wedding photos
+P066  784.0 Man and woman sitting together
+P067  786.0 Man announcing future wife to
+P068  790.0 Pregnant woman looking at phone
+P069  796.0 Man adjusting bow tie
+P070  800.0 Pregnant woman wiping tears
+P071  806.0 Man holding phone in hotel
+P072  810.0 Pregnant woman crying on bench
+P073  814.0 Man ordering security preparation
+P074  818.0 Man questioning daughter on phone
+P075  822.0 Pregnant woman crying on phone
+P076  826.0 Woman crying man calling phone
+P077  830.0 Man listening on phone
+P078  842.0 Man speaking on phone
+P079  950.0 Family approaching man in suit
+P080  952.0 Man scanning crowded hotel ballroom
+P081 1056.0 Businessmen greeting man in suit
+P082 1060.0 Man walking through hotel ballroom
+P083 1062.0 Security officers and executives...
+P084 1066.0 Man and woman preparing together
+P085 1070.0 SUVs arriving at hotel entrance
+P086 1074.0 Coordinator announces arrival to...
+P087 1078.0 Woman sipping champagne in ballroom
+P088 1084.0 Man whispering to woman in
+P089 1088.0 Mrs Kang praises Victoria
+P090 1094.0 Woman and man in conversation
+P091 1096.0 Woman holding champagne approach...
+P092 1104.0 Woman reassures son in ballroom
+P093 1108.0 Man speaking to woman
+P094 1112.0 Man smiling in car
+P095 1118.0 Man introducing himself to man
+P096 1120.0 Men shaking hands in ballroom
+P097 1224.0 Man confronting man in ballroom
+P098 1224.0 Man turns gaze to woman
+P099 1228.0 Man speaking with furious expres...
+P100 1230.0 Man confesses marriage causing c...
+P101 1236.0 Man demands answers in hotel
+P102 1242.0 Champagne flute slipping from hand
+P103 1248.0 Man confronting another man
+P104 1252.0 Man sweating in hotel ballroom
+P105 1264.0 Guests watching public scandal
+P106 1266.0 Man confronts man in ballroom
+P107 1266.0 Man stunned in hotel ballroom
+P108 1270.0 Woman speaking confidently to men
+P109 1274.0 Richard Anderson claims daughter...
+P110 1278.0 Victoria touching Daniel's arm
+P111 1282.0 Man questioning guests in ballroom
+P112 1288.0 Man stammering in disbelief
+P113 1292.0 Man whispering in panic
+P114 1298.0 Man smiling during tense interro...
+P115 1302.0 Woman denying man entry at
+P116 1312.0 Woman pausing during hotel conve...
+P117 1434.0 Woman walking into hotel ballroom
+P118 1438.0 Pregnant woman taking security o...
+P119 1440.0 Woman on snowy bench whispering
+P120 1444.0 Security officer greets pregnant...
+P121 1448.0 Pregnant woman startled by figures
+P122 1450.0 Security officers walking throug...
+P123 1454.0 Man begging in hotel ballroom
+P124 1458.0 Man orders bringing person inside
+P125 1462.0 Man grabbing woman's arm
+P126 1466.0 Three people reacting to Becky
+P127 1470.0 Man questioning woman in ballroom
+P128 1476.0 Victoria speaks to Richard Anderson
+P129 1480.0 Guests reacting to hotel gossip
+P130 1522.0 Woman interrupting with bold dec...
+P131 1526.0 Man accusing man in hotel
+P132 1532.0 Man and woman meeting
+P133 1536.0 Man walking toward pregnant woman
+P134 1728.0 Man staring in stunned horror
+P135 1730.0 Man confronts daughter's husband
+P136 1736.0 Man pleading with pregnant woman
+P137 1740.0 Pregnant woman confronting man
+P138 1742.0 Man pleading in tuxedo
+P139 1748.0 Woman confronting man with tears
+P140 1752.0 Guests judging Daniel in ballroom
+P141 1756.0 Pregnant woman confronting man
+P142 1758.0 Man staring at pregnant belly
+P143 1778.0 Man discusses business investmen...
+P144 1780.0 Man argues with older man
+P145 1784.0 Leather folder placed on table
+P146 1788.0 Chairman approaches man with folder
+P147 1792.0 Man talking to man in
+P148 1796.0 Man leaning forward with hope
+P149 1800.0 Man panicking in ballroom
+P150 1804.0 Man requests documents in ballroom
+P151 1808.0 Man speaking firmly in ballroom
+P152 1986.0 Man protesting to silent mother
+P153 1986.0 Man revealing company debts
+P154 1986.0 Man reveals news to woman
+P155 1990.0 Man pointing at business document
+P156 1994.0 Chairman shares documents with D...
+P157 1998.0 Man questioning woman in hotel
+P158 2002.0 Woman interrupts business meeting
+P159 2008.0 Man confronting woman in ballroom
+P160 2014.0 Pregnant woman staring in disbelief
+P161 2020.0 Woman scoffing in ballroom
+P162 2026.0 Two women confronting in ballroom
+P163 2030.0 Man confronts woman at ballroom
+P164 2032.0 Woman calming crowd in ballroom
+P165 2034.0 Man speaks to man about
+P166 2038.0 Pregnant woman turning away sile...
+P167 2042.0 Man denies business investment f...
+P168 2046.0 Man questioning personal disagre...
+P169 2052.0 Victoria questions investment pa...
+P170 2180.0 Man holding woman hand
+P171 2184.0 Man talking to pregnant woman
+P172 2190.0 Pregnant woman shouting at man
+P173 2196.0 Pregnant woman confronts man
+P174 2202.0 Man and woman marrying in
+P175 2204.0 Woman confronting Daniel with tears
+P176 2210.0 Pregnant woman confronting man i...
+P177 2216.0 Man apologizing in hotel ballroom
+P178 2234.0 Man pleading with pregnant woman
+P179 2236.0 Woman arguing in hotel ballroom
+P180 2238.0 Woman crying in hotel ballroom
+P181 2242.0 Man taking envelope from officer
+P182 2246.0 Chairman examines printed messag...
+P183 2252.0 Guests reacting to scandal
+P184 2256.0 Woman shouting at man
+P185 2260.0 Man reading horror messages
+P186 2266.0 Pregnant woman holding printed m...
+P187 2270.0 Chairman reading message to guests
+P188 2274.0 Pregnant woman supported by man
+P189 2598.0 Man reading letter at desk
+P190 2606.0 Woman covering face in shame
+P191 2610.0 Man standing alone in ballroom
+P192 2614.0 Man helping pregnant woman into
+P193 2614.0 SUVs driving down snowy street
+P194 2620.0 Woman speaking to reporters outside
+P195 2640.0 Woman cuts ribbon holding baby
+P196 2646.0 Woman holding baby while texting
+P197 2650.0 Becky comforting pregnant woman
+P198 2652.0 Baby holding adult hand
+P199 2652.0 Family holding newborn baby
+P200 2652.0 Man typing message on phone
+P201 2654.0 Father comforting pregnant daughter
+P202 2656.0 Gold bracelet in woman's hand
+P203 2656.0 Man giving bracelet to woman
+P204 2660.0 Pregnant woman sipping tea
+P205 2662.0 Woman rejecting phone call
+P206 2666.0 Man staring at phone
+P207 2672.0 Woman holding sleeping baby
+P208 2674.0 Man pleading in corporate boardroom
+F001      - Woman speaking into phone
+F002      - Woman sitting on sofa talking
+F003      - Woman smiling in office
+F004      - Woman speaking in modern boardroom
+F005      - Woman reading message on phone
+F006      - Woman smiling at breakfast table
+F007      - Woman smiling at man across
+F008      - Woman rolling eyes with jealousy
+F009      - Woman reading message on phone
+F010      - Woman selecting black evening gown
+F011      - Woman reviewing business invoice...
+F012      - Woman reading phone in hallway
+F013      - Woman reading text message phone
+F014      - Woman signing authorization docu...
+F015      - Woman shouting on stage
+F016      - Woman smiling on stage
+F017      - Woman signing document at desk
+F018      - Woman sitting in executive office
